@@ -1,1 +1,1 @@
-console.log("saniika")
+console.log("sanika")
